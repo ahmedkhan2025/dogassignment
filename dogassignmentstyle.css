@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+.container {
+    inline-size: 80%;
+    margin: auto;
+    position: relative;
+}
+
+h1 {
+    font-size: 32px;
+    margin-block-start: 20px;
+}
+
+.section-title {
+    font-size: 22px;
+    background: #d6e6f7;
+    padding: 10px;
+    margin-block-start: 40px;
+    border-block-start: 2px solid #aac2da;
+    border-block-end: 2px solid #aac2da;
+    color: #003C7E;
+}
+
+.side-img {
+    inline-size: 260px;
+    position: absolute;
+    inset-block-start: 90px;
+    inset-inline-end: 0;
+    border: 3px solid #999;
+}
+
+table {
+    border-collapse: collapse;
+    inline-size: 60%;
+    margin-block-start: 10px;
+}
+
+table th,
+table td {
+    border: 1px solid #999;
+    padding: 8px;
+}
+
+.table-subtitle {
+    background: #eee;
+    font-weight: bold;
+    text-align: center;
+}
+
+form input {
+    inline-size: 250px;
+    padding: 6px;
+    border: 1px solid #999;
+}
+
+button {
+    padding: 8px 18px;
+    background: #d6e6f7;
+    border: 1px solid #999;
+    cursor: pointer;
+}
